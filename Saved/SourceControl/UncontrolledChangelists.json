@@ -1,0 +1,50 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Levels/L_MainLevelMax.umap",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Blueprints/Game/BP_EDM1507_GameModeMax.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Blueprints/Game/BP_EDM1507_PawnMax.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Blueprints/Game/BP_EDM1507_PlayerControllerMax.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Blueprints/BP_MidiManagerMax.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Blueprints/BP_Clock.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/MSSP_StepSequencer.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Baguette.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/ClackLangue.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/MSS_Sampler+Sequencer.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Petikace.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Petikace_x4_60.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Poum.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/PoumPoum1.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/PoumPoum2.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Poum_x4_60.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Poum_x8_120.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Prrrruu_court.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Prrrruu_long1.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Prrrruu_long2.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Prrrruu_long3.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Prrrruu_long4.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Prrrruu_long5.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Prrrruu_long6.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/RrrrGrondement1.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/RrrrGrondement2.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Souffle.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Tchi_x4_60.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Waaw.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/Woow_x4.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/clac-doigt.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/pooow_x4_60.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/poow1.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/poow2.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/SamplesMax/wooo.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/MSS_Sampler+Sequencer1.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/MSS_Sampler+Sequencer_Tchi.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/MSS_Sampler+Sequencer_Pooow.uasset",
+				"D:/admin/Documents/Unreal Projects/MetaSound_Max/Content/Metasound/MSS_StepSequencer+NoteSequencer.uasset"
+			]
+		}
+	]
+}

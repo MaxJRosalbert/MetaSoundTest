@@ -1,0 +1,14 @@
+[115400:142024:1205/100037.534:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[115400:142024:1205/100038.080:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[115400:142024:1205/100051.970:ERROR:device_event_log_impl.cc(196)] [10:00:51.641] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[138876:134032:1205/100052.978:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-94DF2AB7E0609E6C0A83111483E5F3D8 will be ignored
+[115400:135180:1205/100053.716:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[115400:142024:1205/100053.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[115400:142024:1205/100053.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[115400:142024:1205/100053.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[115400:142024:1205/100053.780:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[115400:135180:1205/100053.868:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[115400:142024:1205/100057.702:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[115400:142024:1205/100102.756:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[115400:142024:1205/100114.039:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[115400:142024:1205/100119.059:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

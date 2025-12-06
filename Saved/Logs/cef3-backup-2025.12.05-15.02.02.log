@@ -1,0 +1,11 @@
+[143660:143652:1205/100137.022:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[143660:143652:1205/100137.223:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[116420:144052:1205/100144.343:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-88CB9CF313753A292AD29DA5A194CCFC will be ignored
+[143660:143652:1205/100144.716:ERROR:device_event_log_impl.cc(196)] [10:01:44.648] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[143660:142632:1205/100145.221:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[143660:143652:1205/100145.268:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[143660:143652:1205/100145.269:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[143660:143652:1205/100145.269:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[143660:143652:1205/100145.269:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[143660:142632:1205/100145.364:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[143660:143652:1205/100202.508:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
